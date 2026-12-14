@@ -322,7 +322,7 @@
   if ($redirs !== false && array_key_exists($codeStd, $redirs))
    $c = 'emoji_u'.strtolower(implode('_', explode('-', $redirs[$codeStd])));
   $r = array();
-  $r[] = "sources/$fontPath/svg/$c.svg";
+  $r[] = "sources/$fontPath/2D/svg/$c.svg";
   $r[] = "sources/$fontPath/third_party/region-flags/waved-svg/$c.svg";
   return $r;
  }
@@ -436,7 +436,7 @@
  function shrinkPNG($src, $png, $h = 112, $async = true)
  {
   $convert = 'convert';
-  $convert.= ' -resize 112x112^';
+  $convert.= ' -resize '.$h.'x'.$h.'^';
   $convert.= ' -strip';
   $convert.= ' -define png:compression-level=9';
   $convert.= ' "'.$src.'"';
