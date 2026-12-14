@@ -31,6 +31,10 @@
   "title": "Toss Face",
   "source": "https://github.com/toss/tossface"
  },
+ "android": {
+  "title": "Android Emoji",
+  "source": "https://github.com/googlefonts/noto-emoji"
+ },
  "whatsapp": {
   "title": "WhatsApp",
   "source": "https://github.com/dmlls/whatsapp-emoji-linux"

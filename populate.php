@@ -6,6 +6,7 @@
   'twemoji' => 'twemoji',
   'openmoji' => 'openmoji',
   'noto' => 'noto-emoji',
+  'android' => 'noto-emoji',
   'blob' => 'blobmoji',
   'facebook' => 'fbmoji',
   'joypixels' => 'joypixels',
@@ -328,6 +329,18 @@
  }
 
  function name_noto($name, $fontPath){return false;}
+
+ function code_android($codeStd, $fontPath, $redirs = false)
+ {
+  $c = 'emoji_u'.strtolower(implode('_', explode('-', $codeStd)));
+  if ($redirs !== false && array_key_exists($codeStd, $redirs))
+   $c = 'emoji_u'.strtolower(implode('_', explode('-', $redirs[$codeStd])));
+  $r = array();
+  $r[] = "sources/$fontPath/3D/png/512/$c.png";
+  return $r;
+ }
+
+ function name_android($name, $fontPath){return false;}
 
  function code_blob($codeStd, $fontPath, $redirs = false)
  {
