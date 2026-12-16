@@ -3,7 +3,7 @@
 	url = https://github.com/googlefonts/noto-emoji.git
 [submodule "sources/blobmoji"]
 	path = sources/blobmoji
-	url = https://github.com/RealityRipple/blobmoji.git
+	url = https://github.com/DavidBerdik/blobmoji2.git
 [submodule "sources/openmoji"]
 	path = sources/openmoji
 	url = https://github.com/hfg-gmuend/openmoji.git
