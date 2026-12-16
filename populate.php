@@ -13,7 +13,8 @@
   'apple' => 'apple-emoji-linux',
   'tossface' => 'tossface',
   'whatsapp' => 'whatsapp-emoji-linux',
-  'oneui' => 'oneui-emoji');
+  'oneui' => 'oneui-emoji',
+  'xero' => 'xeroemoji');
 
  $redirs = array();
  foreach ($fonts as $font => $fontPath)
@@ -25,7 +26,7 @@
    $redirs[$font] = fileReadAlias($fontPath);
  }
  copy('sources/twemoji/LICENSE', './LICENSE-TWEMOJI');
- copy('sources/twemoji/LICENSE-GRAPHICS', './LICENSE-TWEMOJI-GRAPHICS');
+ copy('sources/twemoji/LICENSE-GRAPHICS', './LICENSE-TWEMOJI-GRAPHICS+XERO');
  copy('sources/openmoji/LICENSE.txt', './LICENSE-OPENMOJI');
  copy('sources/noto-emoji/LICENSE', './LICENSE-NOTO+BLOB');
  copy('sources/fbmoji/LICENSE', './LICENSE-FACEBOOK');
@@ -431,6 +432,15 @@
  }
 
  function name_oneui($name, $fontPath){return false;}
+
+ function code_xero($codeStd, $fontPath, $redirs = false)
+ {
+  $r = array();
+  $r[] = "sources/$fontPath/svg/$codeStd.svg";
+  return $r;
+ }
+
+ function name_xero($name, $fontPath){return false;}
 
  function makePNGFromSVG($svg, $png, $h = 112, $async = true)
  {

@@ -42,5 +42,9 @@
  "oneui": {
   "title": "Samsung OneUI Emoji",
   "source": "https://github.com/RealityRipple/oneui-emoji"
+ },
+ "xero": {
+  "title": "Xero Emoji",
+  "source": "https://github.com/maximusmaximus/xeroemoji"
  }
 }

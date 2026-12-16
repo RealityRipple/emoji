@@ -28,3 +28,6 @@
 [submodule "sources/oneui-emoji"]
 	path = sources/oneui-emoji
 	url = https://github.com/RealityRipple/oneui-emoji.git
+[submodule "sources/xeroemoji"]
+	path = sources/xeroemoji
+	url = https://github.com/maximusmaximus/xeroemoji.git
