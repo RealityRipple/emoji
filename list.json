@@ -369,6 +369,12 @@
         "group": "Smileys & Emotion",
         "subgroup": "face-sleepy"
     },
+    "1fae9": {
+        "name": "face with bags under eyes",
+        "ver": "16.0",
+        "group": "Smileys & Emotion",
+        "subgroup": "face-sleepy"
+    },
     "1f637": {
         "name": "face with medical mask",
         "ver": "0.6",
@@ -10256,37 +10262,37 @@
         "subgroup": "person-fantasy"
     },
     "1f9d1-200d-1f384": {
-        "name": "mx claus",
+        "name": "Mx Claus",
         "ver": "13.0",
         "group": "People & Body",
         "subgroup": "person-fantasy"
     },
     "1f9d1-1f3fb-200d-1f384": {
-        "name": "mx claus: light skin tone",
+        "name": "Mx Claus: light skin tone",
         "ver": "13.0",
         "group": "People & Body",
         "subgroup": "person-fantasy"
     },
     "1f9d1-1f3fc-200d-1f384": {
-        "name": "mx claus: medium-light skin tone",
+        "name": "Mx Claus: medium-light skin tone",
         "ver": "13.0",
         "group": "People & Body",
         "subgroup": "person-fantasy"
     },
     "1f9d1-1f3fd-200d-1f384": {
-        "name": "mx claus: medium skin tone",
+        "name": "Mx Claus: medium skin tone",
         "ver": "13.0",
         "group": "People & Body",
         "subgroup": "person-fantasy"
     },
     "1f9d1-1f3fe-200d-1f384": {
-        "name": "mx claus: medium-dark skin tone",
+        "name": "Mx Claus: medium-dark skin tone",
         "ver": "13.0",
         "group": "People & Body",
         "subgroup": "person-fantasy"
     },
     "1f9d1-1f3ff-200d-1f384": {
-        "name": "mx claus: dark skin tone",
+        "name": "Mx Claus: dark skin tone",
         "ver": "13.0",
         "group": "People & Body",
         "subgroup": "person-fantasy"
@@ -21709,6 +21715,12 @@
         "group": "People & Body",
         "subgroup": "person-symbol"
     },
+    "1fac6": {
+        "name": "fingerprint",
+        "ver": "16.0",
+        "group": "People & Body",
+        "subgroup": "person-symbol"
+    },
     "1f435": {
         "name": "monkey face",
         "ver": "0.6",
@@ -22384,6 +22396,36 @@
         "group": "Animals & Nature",
         "subgroup": "animal-marine"
     },
+    "1f980": {
+        "name": "crab",
+        "ver": "1.0",
+        "group": "Animals & Nature",
+        "subgroup": "animal-marine"
+    },
+    "1f99e": {
+        "name": "lobster",
+        "ver": "11.0",
+        "group": "Animals & Nature",
+        "subgroup": "animal-marine"
+    },
+    "1f990": {
+        "name": "shrimp",
+        "ver": "3.0",
+        "group": "Animals & Nature",
+        "subgroup": "animal-marine"
+    },
+    "1f991": {
+        "name": "squid",
+        "ver": "3.0",
+        "group": "Animals & Nature",
+        "subgroup": "animal-marine"
+    },
+    "1f9aa": {
+        "name": "oyster",
+        "ver": "12.0",
+        "group": "Animals & Nature",
+        "subgroup": "animal-marine"
+    },
     "1f40c": {
         "name": "snail",
         "ver": "0.6",
@@ -22676,6 +22718,12 @@
         "group": "Animals & Nature",
         "subgroup": "plant-other"
     },
+    "1fabe": {
+        "name": "leafless tree",
+        "ver": "16.0",
+        "group": "Animals & Nature",
+        "subgroup": "plant-other"
+    },
     "1f347": {
         "name": "grapes",
         "ver": "0.6",
@@ -22908,6 +22956,12 @@
     "1f344-200d-1f7eb": {
         "name": "brown mushroom",
         "ver": "15.1",
+        "group": "Food & Drink",
+        "subgroup": "food-vegetable"
+    },
+    "1fadc": {
+        "name": "root vegetable",
+        "ver": "16.0",
         "group": "Food & Drink",
         "subgroup": "food-vegetable"
     },
@@ -23216,36 +23270,6 @@
         "ver": "5.0",
         "group": "Food & Drink",
         "subgroup": "food-asian"
-    },
-    "1f980": {
-        "name": "crab",
-        "ver": "1.0",
-        "group": "Food & Drink",
-        "subgroup": "food-marine"
-    },
-    "1f99e": {
-        "name": "lobster",
-        "ver": "11.0",
-        "group": "Food & Drink",
-        "subgroup": "food-marine"
-    },
-    "1f990": {
-        "name": "shrimp",
-        "ver": "3.0",
-        "group": "Food & Drink",
-        "subgroup": "food-marine"
-    },
-    "1f991": {
-        "name": "squid",
-        "ver": "3.0",
-        "group": "Food & Drink",
-        "subgroup": "food-marine"
-    },
-    "1f9aa": {
-        "name": "oyster",
-        "ver": "12.0",
-        "group": "Food & Drink",
-        "subgroup": "food-marine"
     },
     "1f366": {
         "name": "soft ice cream",
@@ -26236,6 +26260,12 @@
         "group": "Objects",
         "subgroup": "musical-instrument"
     },
+    "1fa89": {
+        "name": "harp",
+        "ver": "16.0",
+        "group": "Objects",
+        "subgroup": "musical-instrument"
+    },
     "1f4f1": {
         "name": "mobile phone",
         "ver": "0.6",
@@ -27334,6 +27364,12 @@
     "1fa9c": {
         "name": "ladder",
         "ver": "13.0",
+        "group": "Objects",
+        "subgroup": "tool"
+    },
+    "1fa8f": {
+        "name": "shovel",
+        "ver": "16.0",
         "group": "Objects",
         "subgroup": "tool"
     },
@@ -28867,6 +28903,12 @@
         "target": "2122-fe0f",
         "status": "unqualified"
     },
+    "1fadf": {
+        "name": "splatter",
+        "ver": "16.0",
+        "group": "Symbols",
+        "subgroup": "other-symbol"
+    },
     "0023-fe0f-20e3": {
         "name": "keycap: #",
         "ver": "0.6",
@@ -29954,6 +29996,12 @@
     "1f1e8-1f1f5": {
         "name": "flag: Clipperton Island",
         "ver": "2.0",
+        "group": "Flags",
+        "subgroup": "country-flag"
+    },
+    "1f1e8-1f1f6": {
+        "name": "flag: Sark",
+        "ver": "16.0",
         "group": "Flags",
         "subgroup": "country-flag"
     },
